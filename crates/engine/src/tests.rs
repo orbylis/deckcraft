@@ -10091,3 +10091,25 @@ fn restoring_the_artistic_original_drops_the_stale_svg() {
     s.execute("picture.reset", &json!({})).unwrap();
     assert!(state_of(&s).0.is_some(), "reset with no effect in place keeps the vector");
 }
+
+#[test]
+fn ctrl_enter_moves_to_the_next_placeholder_then_a_new_slide() {
+    let mut s = session();
+    s.execute("slide.new", &json!({"layout": "titleAndContent"})).unwrap();
+    let ids: Vec<_> = s.doc().unwrap().shapes().iter().filter(|sh| sh.ph.is_some()).map(|sh| sh.id).collect();
+    let (slides, slide) = (s.doc().unwrap().doc.slides.len(), s.doc().unwrap().selection.slide);
+    let editing = |s: &Session| s.doc().unwrap().selection.text.as_ref().map(|t| t.shape);
+    let cmd = Mods { cmd: true, ..Default::default() };
+
+    s.execute("text.edit", &json!({"id": ids[0].0})).unwrap();
+    s.key("Enter", cmd).unwrap();
+    assert_eq!(editing(&s), Some(ids[1]));
+    assert!(s.ui_requests.iter().all(|r| !matches!(r, crate::UiRequest::StartShow { .. })), "no slide show starts");
+
+    s.key("Enter", cmd).unwrap();
+    let d = s.doc().unwrap();
+    assert_eq!(d.doc.slides.len(), slides + 1);
+    assert_eq!(d.selection.slide, slide + 1);
+    let first = d.shapes().iter().find(|sh| sh.ph.is_some()).map(|sh| sh.id);
+    assert_eq!(editing(&s), first);
+}
