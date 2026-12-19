@@ -775,6 +775,7 @@ mod tests {
                     highlight_click: false,
                     sound: Some(id(5)),
                     stop_sound: false,
+                    text_color: false,
                     zoom_return: None,
                 }),
                 text: Some(text),
@@ -896,6 +897,7 @@ mod tests {
             highlight_click: false,
             sound: None,
             stop_sound: false,
+            text_color: false,
             zoom_return: None,
         }
     }
