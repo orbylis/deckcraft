@@ -120,7 +120,10 @@ fn new(s: &mut Session, p: &Value) -> Result<Value> {
     };
     let slides = doc.slides.len();
     let title = s.next_untitled();
-    let i = s.add_document(DocState::new(doc, None, title));
+    let missing = crate::fonts::missing_fonts(&doc);
+    let mut state = DocState::new(doc, None, title);
+    state.missing_fonts = missing;
+    let i = s.add_document(state);
     let mut out = json!({"document": i, "slides": slides});
     if let Some(name) = template_name {
         out["template"] = json!(name);

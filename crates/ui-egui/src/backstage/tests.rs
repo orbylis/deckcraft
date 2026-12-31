@@ -161,7 +161,7 @@ fn the_new_pages_templates_have_no_fold() {
         view.query_all_by_label("Templates").all(|node| node.accesskit_node().data().is_expanded().is_none()),
         "the templates heading opens and closes nothing"
     );
-    page_choice(&h, "Briefing");
+    page_choice(&h, "Aurora");
 }
 
 /// Home heads its new presentations and starter templates with plain page headings, as the New page does: neither

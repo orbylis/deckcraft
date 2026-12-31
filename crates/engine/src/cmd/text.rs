@@ -33,6 +33,7 @@ pub(crate) use formatting::{format_body, format_para, format_run, format_run_lev
 pub use ime::{cell_range_underlines, range_underlines};
 use ime::{commit, compose};
 pub(crate) use layout::ctx_for;
+pub(crate) use layout::fit_text_box_in;
 pub use layout::{caret_line, fit_text_box, layout_for, text_frame, text_pos_at};
 
 /// Catalogue text-editing, selection, autocorrect, font, IME, and surrounding-deletion commands

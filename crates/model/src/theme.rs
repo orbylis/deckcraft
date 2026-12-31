@@ -254,6 +254,93 @@ pub fn builtin_themes() -> Vec<Theme> {
             "Roboto",
             "Roboto",
         ),
+        t(
+            "Aurora",
+            scheme(
+                "Aurora",
+                ["FFFFFF", "0B1026", "E6E9FF", "171D3D", "7C5CFF", "22D3EE", "F472B6", "A3E635", "FBBF24", "60A5FA", "22D3EE", "F472B6"],
+            ),
+            "Sora",
+            "Inter",
+        ),
+        t(
+            "Citrus Pop",
+            scheme(
+                "Citrus Pop",
+                ["2B1A10", "FFF8E7", "5A2E0E", "FFEFC2", "FF6B1A", "FF3D68", "0FA3B1", "FFD23F", "7BC950", "8B5CF6", "0FA3B1", "8B5CF6"],
+            ),
+            "Bricolage Grotesque",
+            "DM Sans",
+        ),
+        t(
+            "Coastline",
+            scheme(
+                "Coastline",
+                ["0B2A36", "FFFFFF", "063B4C", "F4E3C1", "118AB2", "06D6A0", "EF6F6C", "F4B942", "073B4C", "7B6CF6", "118AB2", "7B6CF6"],
+            ),
+            "Outfit",
+            "Work Sans",
+        ),
+        t(
+            "Bauhaus",
+            scheme(
+                "Bauhaus",
+                ["111111", "F5F1E8", "1D1D1D", "E9E2D0", "E63329", "1D4ED8", "F7B801", "111111", "2E8B57", "F97316", "1D4ED8", "E63329"],
+            ),
+            "Archivo Black",
+            "Work Sans",
+        ),
+        t(
+            "Editorial",
+            scheme(
+                "Editorial",
+                ["1C1B1A", "FAF6F0", "3A2F2A", "F0E8DC", "C2502D", "6B7A3A", "D9A404", "6D2E5B", "2F5D73", "A44A3F", "C2502D", "6D2E5B"],
+            ),
+            "DM Serif Display",
+            "DM Sans",
+        ),
+        t(
+            "Botanical",
+            scheme(
+                "Botanical",
+                ["1B2A20", "FBFADA", "12372A", "EDF0D4", "436850", "E9A23B", "A23E48", "8FA876", "2F6F73", "6B4226", "2F6F73", "A23E48"],
+            ),
+            "Fraunces",
+            "Manrope",
+        ),
+        t(
+            "Sunset",
+            scheme(
+                "Sunset",
+                ["2D1B3D", "FFF7F0", "2D1B69", "FDE8D7", "B5179E", "F9844A", "7209B7", "FFD166", "F72585", "4361EE", "7209B7", "B5179E"],
+            ),
+            "Playfair Display",
+            "Lato",
+        ),
+        t(
+            "Blueprint",
+            scheme(
+                "Blueprint",
+                ["FFFFFF", "0A2A5E", "DCEBFF", "12376F", "38BDF8", "FBBF24", "34D399", "F472B6", "A78BFA", "3B82F6", "38BDF8", "A78BFA"],
+            ),
+            "Space Grotesk",
+            "Inter",
+        ),
+        t(
+            "Candy",
+            scheme("Candy", ["2A1A4A", "F3EEFF", "4C1D95", "FFFFFF", "6D28D9", "EC4899", "38BDF8", "34D399", "FACC15", "FB7185", "6D28D9", "EC4899"]),
+            "Poppins",
+            "Nunito Sans",
+        ),
+        t(
+            "Boardroom",
+            scheme(
+                "Boardroom",
+                ["1E1B4B", "FFFFFF", "312E81", "EEF2FF", "3730A3", "059669", "D97706", "E11D48", "0284C7", "7C3AED", "3730A3", "7C3AED"],
+            ),
+            "Inter Display",
+            "Inter",
+        ),
     ]
 }
 

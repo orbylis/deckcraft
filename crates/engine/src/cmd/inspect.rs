@@ -39,6 +39,7 @@ fn document(s: &mut Session, _p: &Value) -> Result<Value> {
         "slides": slides,
         "sections": d.sections.iter().map(|x| json!({"name": x.name, "slides": x.slides.len()})).collect::<Vec<_>>(),
         "theme": m.map(|m| m.theme.name.clone()),
+        "colors": m.map(|m| m.theme.colors.colors.iter().map(|c| format!("#{}", c.hex())).collect::<Vec<_>>()),
         "fonts": m.map(|m| json!({"major": m.theme.fonts.major.latin, "minor": m.theme.fonts.minor.latin})),
         "layouts": m.map(|m| m.layouts.iter().map(|l| json!({"id": l.id, "name": l.name})).collect::<Vec<_>>()),
         "selection": serde_json::to_value(&st.selection).unwrap_or_default(),

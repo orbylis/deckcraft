@@ -23,6 +23,7 @@ pub mod links;
 pub mod media_refs;
 pub mod recovery;
 pub mod sample;
+pub mod slide_kit;
 pub mod sounds;
 pub mod spell;
 pub mod templates;
